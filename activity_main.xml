@@ -1,0 +1,848 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B1B1B"
+    tools:context=".MainActivity">
+
+    <ScrollView
+        android:id="@+id/scrollViewMain"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imageView2">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="start"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/Text1"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:gravity="bottom|start"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/vag"
+                    android:text="Мы предлагаем"
+                    android:textColor="#E30417"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    tools:ignore="HardcodedText" />
+
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="1"
+                    app:tint="#FB0000"
+                    android:contentDescription="Иконка глобуса"
+                    app:srcCompat="@drawable/globe"
+                    tools:ignore="ContentDescription,UseAppTint" />
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:id="@+id/HorizontalScrollView1"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="16dp"
+                android:foregroundGravity="top"
+                android:scrollbars="none"
+                tools:ignore="MissingConstraints,SpeakableTextPresentCheck">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal"
+                    tools:ignore="ScrollViewSize">
+
+                    <!-- Card 1: 24/48h Tour -->
+                    <FrameLayout
+                        android:id="@+id/card_tour_24h"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_1"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tour_24h_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="60dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="Обзорная экскурсия на двухэтажном автобусе 24 и 48 часов"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tour_24h_subtitle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="Единый билет на 2 маршрута"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <Button
+                                android:id="@+id/tour_24h_button"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="50dp"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Купить"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- Card 2: Boat Tour -->
+                    <FrameLayout
+                        android:id="@+id/card_boat_tour"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_10"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/boat_tour_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="60dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="Речные прогулки"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/boat_tour_subtitle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="Доступен 1 экскурсионный маршрут"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <Button
+                                android:id="@+id/boat_tour_button"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="50dp"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Купить"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- Card 3: Guided Tour -->
+                    <FrameLayout
+                        android:id="@+id/card_guided_tour"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_12"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/guided_tour_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="60dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="Экскурсия с профессиональным гидом"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/guided_tour_subtitle"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="Доступно на борту"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <Button
+                                android:id="@+id/guided_tour_button"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="50dp"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Купить"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </FrameLayout>
+                    
+                    <!-- Card 4: Panorama Tour (Combo 1) -->
+                    <FrameLayout
+                        android:id="@+id/card_panorama_tour"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_15"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/panorama_tour_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="60dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="КОМБО - АВТОБУСЫ CITY SIGHTSEEING МОСКВА 48 ЧАСОВ + FUTURIONE"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <Button
+                                android:id="@+id/panorama_tour_button"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="50dp"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Купить"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- NEW Card: Combo 2 -->
+                    <FrameLayout
+                        android:id="@+id/card_combo2"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_3"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/combo2_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="60dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="КОМБО - АВТОБУСЫ CITY SIGHTSEEING МОСКВА 48 ЧАСОВ + FUTURIONE + КОЛЕСО ОБОЗРЕНИЯ СОЛНЦЕ МОСКВЫ"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <Button
+                                android:id="@+id/combo2_button"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="50dp"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Купить"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- NEW Card: Combo 3 -->
+                    <FrameLayout
+                        android:id="@+id/card_combo3"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_4"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/combo3_title"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="60dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="КОМБО-БИЛЕТ: АВТОБУСНАЯ ЭКСКУРСИЯ МОСКВА (48 ЧАСОВ) + КОЛЕСО ОБОЗРЕНИЯ «СОЛНЦЕ МОСКВЫ»"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <Button
+                                android:id="@+id/combo3_button"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="50dp"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Купить"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </FrameLayout>
+                    
+                    <!-- Card 5: Routes Schedule -->
+                    <FrameLayout
+                        android:id="@+id/card_routes_schedule"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_5"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="60dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="Маршруты и расписание"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                                
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <Button
+                                android:id="@+id/RouteButton2"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="50dp"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Узнать подробнее"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- Card 6: Vacancies -->
+                    <FrameLayout
+                        android:id="@+id/card_vacancies"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp">
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_2"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="8dp"
+                                android:layout_marginTop="60dp"
+                                android:layout_marginEnd="8dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="Вакансии"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+
+                            <View
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1" />
+
+                            <Button
+                                android:id="@+id/vacanciesButton"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="50dp"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Подробнее"
+                                android:textColor="#FFFFFF"
+                                android:textSize="15sp"
+                                android:textStyle="bold" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:id="@+id/Text2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:gravity="bottom|start"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:fontFamily="@font/vag"
+                    android:text="Вас заинтересует"
+                    android:textColor="#E30417"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="1"
+                    app:tint="#FB0000"
+                    app:srcCompat="@drawable/star" />
+            </LinearLayout>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="16dp"
+                android:layout_marginBottom="8dp"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <!-- Rent -->
+                    <FrameLayout
+                        android:id="@+id/RentTile"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_marginEnd="16dp">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_7"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="80dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="АРЕНДА АВТОБУСА"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                            <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <Button
+                                android:id="@+id/RentButton"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Подробнее"
+                                android:textColor="#FFFFFF" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- Group -->
+                    <FrameLayout
+                        android:id="@+id/GroupTile"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_marginEnd="16dp">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_13"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="80dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="ГРУППОВЫЕ ЭКСКУРСИИ"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                            <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <Button
+                                android:id="@+id/GroupButton"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Узнать подробнее"
+                                android:textColor="#FFFFFF" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <!-- Free -->
+                    <FrameLayout
+                        android:id="@+id/FreeTile"
+                        android:layout_width="200dp"
+                        android:layout_height="350dp"
+                        android:layout_marginEnd="16dp">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/photo_8"
+                            app:shapeAppearanceOverlay="@style/ShapeAppearance.MyCustomCorners" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:background="@drawable/background"
+                            android:gravity="top|center"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="80dp"
+                                android:fontFamily="@font/vag2"
+                                android:text="БЕСПЛАТНЫЕ КАТЕГОРИИ"
+                                android:textAlignment="center"
+                                android:textColor="#FFFFFF"
+                                android:textSize="16sp"
+                                android:textStyle="bold" />
+                            <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+                            <Button
+                                android:id="@+id/freeButton"
+                                style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+                                android:layout_width="180dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="#FB0000"
+                                android:stateListAnimator="@null"
+                                app:strokeWidth="0dp"
+                                android:text="Подробнее"
+                                android:textColor="#FFFFFF" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <LinearLayout
+                android:id="@+id/Text3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:gravity="bottom|start"
+                android:orientation="horizontal">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:fontFamily="@font/vag"
+                    android:text="Маршруты"
+                    android:textColor="#E30417"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginBottom="5dp"
+                    android:layout_weight="1"
+                    app:tint="#FB0000"
+                    app:srcCompat="@drawable/route_40" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/routeLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:layout_marginEnd="32dp"
+                android:orientation="vertical">
+
+                <FrameLayout
+                    android:id="@+id/route_1_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/background2"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+                        <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" app:srcCompat="@drawable/map_point" app:tint="#E30417" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Маршруты №1" android:textColor="#FFF" android:textAlignment="center" android:fontFamily="@font/vag2" android:textStyle="bold" />
+                        <TextView android:id="@+id/route_1_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFF" android:textSize="16sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/route_1_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFF" android:textSize="14sp" />
+                        <Button android:id="@+id/route_1_button" style="@style/Widget.MaterialComponents.Button.UnelevatedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:backgroundTint="#E30417" android:stateListAnimator="@null" app:strokeWidth="0dp" android:text="Карта" android:textColor="#FFFFFF" />
+                    </LinearLayout>
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/route_2_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:background="@drawable/background3"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+                        <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" app:srcCompat="@drawable/map_point" app:tint="#20CA20" />
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Маршруты №2" android:textColor="#FFF" android:textAlignment="center" android:fontFamily="@font/vag2" android:textStyle="bold" />
+                        <TextView android:id="@+id/route_2_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFF" android:textSize="16sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/route_2_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFF" android:textSize="14sp" />
+                        <Button android:id="@+id/route_2_button" style="@style/Widget.MaterialComponents.Button.UnelevatedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:backgroundTint="#20CA20" android:stateListAnimator="@null" app:strokeWidth="0dp" android:text="Карта" android:textColor="#FFFFFF" />
+                    </LinearLayout>
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:background="#e40814"
+        android:paddingStart="16dp"
+        android:scaleType="fitStart"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/photo_18" />
+
+    <Spinner
+        android:id="@+id/citySpinner"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:background="@null"
+        android:popupBackground="#1B1B1B"
+        app:layout_constraintBottom_toBottomOf="@id/imageView2"
+        app:layout_constraintEnd_toEndOf="@id/imageView2"
+        app:layout_constraintTop_toTopOf="@id/imageView2" />
+        
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
